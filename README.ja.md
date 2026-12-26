@@ -21,8 +21,6 @@ QBDrumMap で作成したドラムマップを使用し、
 
 ---
 
----
-
 ## 🧠 概要
 
 QBDrummer は、  
@@ -32,8 +30,6 @@ QBDrummer は、
 ドラムマップを介して  
 「ドラムの意味（Articulation）」を基準に変換を行うため、  
 同じ MIDI データを複数のドラム音源で使い回すことができます。
-
----
 
 ---
 
@@ -47,8 +43,6 @@ https://github.com/MinMax25/QBDrumMap
 
 ---
 
----
-
 ## 🎹 DAW での使い方
 
 1. ドラムトラックに **QBDrummer（VST3）** を挿す  
@@ -56,8 +50,6 @@ https://github.com/MinMax25/QBDrumMap
 3. QBDrumMap で作成したドラムマップを読み込む  
 
 Studio One では **Note FX 的な使い方**になります。
-
----
 
 ---
 
@@ -104,9 +96,6 @@ QBDrummer のドラムマップ（プリセット）は、以下のフォルダ�
 - Audio の加工は行いません  
 - 別途 **QBDrumMap** が必要です  
 
----
-
-  
 ---
 
 ## ビルド要件
